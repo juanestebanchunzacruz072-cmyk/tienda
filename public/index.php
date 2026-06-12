@@ -119,7 +119,7 @@
                     </li>
                     <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
                         <!-- Enlace al login del sistema -->
-                        <a class="btn btn-outline-light rounded-pill px-4" href="login.php">Ingresar al Sistema</a>
+                        <a class="btn btn-outline-light rounded-pill px-4" href="../vistas/auth/login.php">Ingresar al Sistema</a>
                     </li>
                 </ul>
             </div>
